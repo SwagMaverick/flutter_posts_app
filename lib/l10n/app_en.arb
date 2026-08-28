@@ -1,0 +1,28 @@
+{
+  "@@locale": "en",
+  "appTitle": "Posts",
+  "postsTitle": "Posts",
+  "postDetailTitle": "Post #{id}",
+  "@postDetailTitle": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "postAuthor": "Author #{userId}",
+  "@postAuthor": {
+    "placeholders": {
+      "userId": {
+        "type": "int"
+      }
+    }
+  },
+  "retry": "Retry",
+  "emptyPosts": "No posts yet",
+  "errorServer": "Something went wrong on the server. Please try again later.",
+  "errorNetwork": "No internet connection. Check your network and try again.",
+  "errorTimeout": "The request took too long. Please try again.",
+  "errorUnknown": "An unexpected error occurred.",
+  "errorCache": "Could not read saved posts."
+}
